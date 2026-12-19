@@ -1,9 +1,9 @@
 {
-  "name": "f5-hm-10",
+  "name": "f6-hm-29",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://nikitapro965.github.io/f5-hm-10/",
+  "homepage": "https://nikitapro965.github.io/f6-hm-29/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
